@@ -3,7 +3,7 @@ import Sublevel.Period.Dates
 /-!
 # Merging dates into blocks
 
-Section 4 of `paper/n_player_periodic_equilibria.tex`, subsections
+Section 4 of the paper, subsections
 "Which dates can we merge?" and "The cost of a new tie". A profile of
 independent planned dates on `N` finite dates is replaced by its image under
 a monotone map onto at most `k` blocks. Each block has a representative date

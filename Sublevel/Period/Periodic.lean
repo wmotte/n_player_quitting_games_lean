@@ -5,7 +5,7 @@ import Sublevel.Period.Perturb
 /-!
 # From bounded dates to a periodic equilibrium
 
-Section 4 of `paper/n_player_periodic_equilibria.tex`.
+Section 4 of the paper.
 
 `MergeWith r β` says that the planned dates of any laws can be merged into
 at most `k` blocks at cost `β k` per comparison. `Merge.lean` gives

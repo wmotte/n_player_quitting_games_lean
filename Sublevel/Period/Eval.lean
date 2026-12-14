@@ -3,7 +3,7 @@ import Sublevel.Game
 /-!
 # Evaluations by stage weights
 
-Section 6.1 of `paper/n_player_periodic_equilibria.tex`. Player `i`
+Section 6.1 of the paper. Player `i`
 receives the stage payoff `r ∅ i` before absorption and `r S i` from the
 absorbing date onwards. A sequence of nonnegative weights `θ` summing to one
 evaluates the stream by its weighted mean. Dates start at `0`: the stage

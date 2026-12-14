@@ -6,7 +6,7 @@ import Sublevel.Period.Stationary
 # One profile for many evaluations
 
 Corollary "Uniformity" in Section 6.1 of
-`paper/n_player_periodic_equilibria.tex`. Let `M > 0` bound every
+the paper. Let `M > 0` bound every
 within-player payoff difference, the empty outcome included, and let `k` be
 a positive integer with `g = ε - B_n W/k > 0`. One independent profile of
 period at most `k`, with every date reached, is an `ε`-equilibrium of the

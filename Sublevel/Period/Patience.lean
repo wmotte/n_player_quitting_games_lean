@@ -4,7 +4,7 @@ import Sublevel.Period.Bridge
 /-!
 # Patience in a fixed game
 
-Section 6.2 of `paper/n_player_periodic_equilibria.tex`, Theorem
+Section 6.2 of the paper, Theorem
 "Patience in a fixed game" (`thm:patience`). Players `0` and `1` stand for
 the paper's players 1 and 2, and dates start at `0`.
 

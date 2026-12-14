@@ -1,6 +1,6 @@
 # Statement map: the paper’s statements and their Lean counterparts
 
-Paper: `paper/n_player_periodic_equilibria.tex`.
+Paper: ‘Periodic approximate equilibria in n-player quitting games’ (preprint on HexagonMath).
 
 Status values:
 

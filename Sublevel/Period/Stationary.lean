@@ -4,7 +4,7 @@ import Sublevel.Game
 # An exact stationary equilibrium when one player quits alone
 
 Subsection "When one player quits alone" of
-`paper/n_player_periodic_equilibria.tex`. Suppose every player prefers
+the paper. Suppose every player prefers
 any opponent quitting alone to quitting alone itself: `r {i} i < r {j} i`
 for `i ≠ j`. Then the game has an exact equilibrium in stationary strategies
 with all quit probabilities below one.

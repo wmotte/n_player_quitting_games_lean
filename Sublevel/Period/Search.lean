@@ -4,7 +4,7 @@ import Sublevel.Period.MergeBn
 # A finite search for rational data
 
 Subsection "A finite search for rational data" in Section 6 of
-`paper/n_player_periodic_equilibria.tex`, bounded case. Take `k` with
+the paper, bounded case. Take `k` with
 `g = ε - B_n W/k > 0` and merge a bounded profile with gain below `g/4`.
 Round each player's first `c - 1` date masses down to multiples of `1/N`
 and put the remainder at the last finite date (`round_law`). Changing one

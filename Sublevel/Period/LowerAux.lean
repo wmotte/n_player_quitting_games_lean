@@ -3,7 +3,7 @@ import Sublevel.Period.Perturb
 /-!
 # Analytic lemmas for the lower bound on the period
 
-Section 5 of `paper/n_player_periodic_equilibria.tex`, the part that only
+Section 5 of the paper, the part that only
 concerns finite sequences of probabilities. For one original player `i` of the
 cyclic game, `a`, `b` and `e` are the quit probabilities of the next player,
 the previous player and the group of additional players. `lowU a b e t` is the

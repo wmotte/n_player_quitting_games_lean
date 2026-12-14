@@ -5,7 +5,7 @@ import Sublevel.Period.LowerAux
 # A lower bound on the shortest period
 
 Theorem 2 (lower half) and Section 5 of
-`paper/n_player_periodic_equilibria.tex`. The three original players
+the paper. The three original players
 `lowO hn 0`, `lowO hn 1`, `lowO hn 2` play the cyclic game of the paper, with
 indices read in `Fin 3`. A nonempty coalition pays an original player with
 own, next and previous indicators `X`, `A`, `B` the amount

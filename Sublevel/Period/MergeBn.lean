@@ -5,7 +5,7 @@ import Sublevel.Period.Merge16
 /-!
 # The merging constant `B_n`
 
-Theorem 1 of `paper/n_player_periodic_equilibria.tex` uses
+Theorem 1 of the paper uses
 `B_n = 4 min(n, 4)`. Section 4.2 merges at cost `2nW/k` per comparison
 (`Dates.merge`), Section 4.3 at cost `8W/k` (`Dates.merge16`). Written as
 `B W / (2k)`, the first gives `B = 4n` and the second `B = 16`; the smaller

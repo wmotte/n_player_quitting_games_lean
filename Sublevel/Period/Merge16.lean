@@ -3,7 +3,7 @@ import Sublevel.Period.Merge
 /-!
 # Merging dates at a cost independent of the number of players
 
-Section 4.3 of `paper/n_player_periodic_equilibria.tex`, "A bound
+Section 4.3 of the paper, "A bound
 independent of the number of players". The theorem `merge16` has the shape of
 `merge` with the bound `8 * W / k` in place of `2 * n * W / k`.
 

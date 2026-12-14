@@ -3,7 +3,7 @@ import Sublevel.Semantics.Series
 /-!
 # Planned dates
 
-Section 1.1 and Section 4 of `paper/n_player_periodic_equilibria.tex`.
+Section 1.1 and Section 4 of the paper.
 Each player's behavioural strategy induces a law for the planned date at
 which it quits if nobody has quit earlier. Dates `0, …, N - 1` are finite
 and `Fin.last N` stands for "never" (or "not before `N`"). With independent

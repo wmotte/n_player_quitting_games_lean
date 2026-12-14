@@ -4,7 +4,7 @@ import Sublevel.Period.Stationary
 /-!
 # Theorem 1 with the period bound `B_n W/ε`
 
-`exists_periodic_Bn` is Theorem 1 of `paper/n_player_periodic_equilibria.tex`:
+`exists_periodic_Bn` is Theorem 1 of the paper:
 every quitting game has, for every `ε > 0`, an independent `ε`-equilibrium
 of period at most `⌊B_n W/ε⌋ + 1`, `B_n = 4 min(n, 4)`, in which every date
 is reached with positive probability. Here `W` is any bound on the range of

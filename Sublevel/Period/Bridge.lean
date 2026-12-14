@@ -3,7 +3,7 @@ import Sublevel.Period.Dates
 /-!
 # From quit probabilities to planned dates
 
-Section 1.1 of `paper/n_player_periodic_equilibria.tex`. If nobody survives
+Section 1.1 of the paper. If nobody survives
 to date `N`, the payoff of a profile equals the expected payoff of the first
 quitters under independent planned dates with the laws `lawsOf N σ`. The
 payoff is linear in one player's law, so a deviation is an average of
