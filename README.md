@@ -18,10 +18,6 @@ The second point outside Lean is a modelling step. At any time before absorption
 - `Degree.lean`, files under `Topology/`, `Core.lean` and `Main.lean` correspond to section 3. They define the degree interface, and prove results on the degree of sets of isolated roots, Lemma S, on the components of strict sublevels, Lemma A, and reach a contradiction in `no_positive_minimum`.
 - Files under `Period/` correspond to sections 1.1, 1.2 and 4 to 6.3. They define private dates (`Dates`, `Bridge`), the exact stationary equilibrium (`Stationary`), ways of merging dates at cost 2nW/k (`Merge`) and 8W/k (`Merge16`) and define B_n (`MergeBn`), prove results on repeating profiles so that all dates are reachable (`Periodic`, `Perturb`), and hence prove Theorem 1 and the upper bound in Theorem 2 (`Main`), and the lower bound in Theorem 2 (`LowerAux`, `Lower`), and results on evaluations and uniformity (`Eval`, `Uniform`), patience (`Patience`) and finding an ε-equilibrium in finitely many steps (`Search`).
 
-## Paper
-
-The directory `paper/` contains the .tex file for the paper and a compiled version, `paper/n_player_periodic_equilibria.pdf`. The bibliography is included in the .tex file. Running `paper/build.sh` will compile the paper using xelatex and biber (from a suitable installation of TeX Live including latexmk, and the STIX Two and TeX Gyre fonts), placing the output in `paper/build/` and copying the .pdf back to `paper/`.
-
 ## Trust
 
 Subject to the two exceptions mentioned above, all results relied on are either verified by the Lean kernel, or taken from Mathlib. In particular there are no `sorry`, `admit`, `axiom` or `native_decide`. Running `scripts/check_axioms.lean` checks all theorems defined in any of the `Sublevel` modules, prints out which axioms are used to prove the main theorems, and fails if any of these theorems depends on axioms other than `propext`, `Classical.choice` and `Quot.sound`.
